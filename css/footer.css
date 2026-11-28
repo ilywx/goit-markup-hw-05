@@ -79,7 +79,7 @@
 }
 
 .footer-formbox {
-  margin-left: 80px;
+  margin-left: auto;
 }
 
 .form-text {
@@ -105,16 +105,22 @@
   background-color: transparent;
   font-family: "Roboto", sans-serif;
   font-weight: 400;
-  font-size: 12px;
-  line-height: 2;
+  font-size: 14px;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   color: #ffffff;
   padding-left: 16px;
+  outline: transparent;
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .input-footer::placeholder {
   color: #ffffff;
+}
+
+.input-footer:focus {
+  border-color: #31d0aa;
 }
 
 .form-button {
@@ -132,6 +138,12 @@
   color: #ffffff;
   background-color: #4d5ae5;
   border-radius: 4px;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-button:hover,
+.form-button:focus {
+  background-color: #31d0aa;
 }
 
 .footer-icon {
